@@ -6,6 +6,7 @@ brave-origin-bin
 brightnessctl
 fastfetch
 ffmpeg
+flatpak
 foot
 fuzzel
 gimp
@@ -39,6 +40,7 @@ pipewire-jack
 pipewire-pulse
 playerctl
 plymouth
+podman-compose
 polkit
 polkit-gnome
 power-profiles-daemon
