@@ -54,6 +54,8 @@ steam
 swaybg
 swaylock
 vesktop-bin
+wine
+wine-mono
 wireplumber
 xdg-desktop-portal-gnome
 xdg-desktop-portal-gtk

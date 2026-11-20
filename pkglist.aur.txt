@@ -1,5 +1,6 @@
 bibata-cursor-theme-bin
 imhex-bin
+lug-helper
 proton-ge-custom-bin
 vesktop-bin
 wayvr-bin
