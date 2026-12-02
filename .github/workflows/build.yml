@@ -11,9 +11,9 @@ jobs:
       matrix:
         include:
           - tag: norman
-            modules: base workstation norman
+            modules: base linux-eac workstation norman
           - tag: normette
-            modules: base workstation normette
+            modules: base linux workstation normette
     permissions:
       contents: read
       id-token: write

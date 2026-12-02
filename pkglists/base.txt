@@ -2,14 +2,16 @@ base
 base-devel
 bootc
 btrfs-progs
+cachyos-keyring
+cachyos-mirrorlist
 chaotic-keyring
 chaotic-mirrorlist
 dosfstools
 e2fsprogs
 grml-zsh-config
 iwd
-linux
 linux-firmware
+mkinitcpio
 openssh
 podman
 skopeo

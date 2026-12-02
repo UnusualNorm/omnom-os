@@ -6,13 +6,13 @@ jdk-openjdk
 lib32-nvidia-utils
 lib32-vulkan-icd-loader
 libva-nvidia-driver
+linux-cachyos-eac-nvidia-open
 lld
 llvm
 lug-helper
 mono
 mono-msbuild
 mono-msbuild-sdkresolver
-nvidia-open
 nvidia-utils
 python-curl_cffi
 rust

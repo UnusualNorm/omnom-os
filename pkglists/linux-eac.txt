@@ -1,0 +1,9 @@
+cachyos-eac-signing-key
+cachyos-keyring
+cachyos-mirrorlist
+efibootmgr
+linux-cachyos-eac
+sbctl
+sbsigntools
+systemd-boot-cachyos-signed
+tpm2-tools
