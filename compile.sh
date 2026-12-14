@@ -3,8 +3,8 @@ set -euo pipefail
 mkdir -p aurpkgs
 sudo podman run --rm -i \
     -v "$PWD/aurpkgs:/aurpkgs:Z" \
-    -v "$PWD/pkglist.aur.txt:/tmp/pkglist.aur.txt:ro,Z" \
-    -v "$PWD/pkgbuilds:/tmp/pkgbuilds:ro,Z" \
+    -v "$PWD/pkglist.aur.txt:/pkglist.aur.txt:ro,Z" \
+    -v "$PWD/pkgbuilds:/pkgbuilds:ro,Z" \
     ghcr.io/archlinux/archlinux:base-devel bash -se <<'ROOT'
 set -euo pipefail
 printf '\n[multilib]\nInclude = /etc/pacman.d/mirrorlist\n' >> /etc/pacman.conf
@@ -15,8 +15,7 @@ useradd -m -u 1000 builder
 echo 'builder ALL=(ALL) NOPASSWD: ALL' > /etc/sudoers.d/builder
 chmod 0440 /etc/sudoers.d/builder
 
-cp -R /tmp/pkgbuilds /home/builder/pkgbuilds
-chown -R builder:builder /home/builder/pkgbuilds
+chown -R builder:builder /aurpkgs
 printf '\n[aur]\nSigLevel = Optional TrustAll\nServer = file:///aurpkgs\n' >> /etc/pacman.conf
 
 sudo -u builder bash -se <<'BUILDER'
@@ -30,10 +29,10 @@ git clone https://aur.archlinux.org/aurutils.git
 (cd aurutils && makepkg -si --noconfirm)
 
 export AUR_PAGER=ls
-xargs -r aur sync --noconfirm < /tmp/pkglist.aur.txt
+xargs -r aur sync --noconfirm < /pkglist.aur.txt
 
 shopt -s nullglob
-for package in /home/builder/pkgbuilds/*; do
+for package in /pkgbuilds/*; do
     cd -- "$package"
     aur build --syncdeps --noconfirm
 done
