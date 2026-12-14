@@ -4,6 +4,7 @@ bitwarden
 blender
 brave-origin-bin
 brightnessctl
+epic-games-launcher-bin
 fastfetch
 ffmpeg
 flatpak
@@ -49,11 +50,11 @@ proton-ge-custom-bin
 qdirstat
 quickshell
 rtkit
+spotifast-bin
 spotify-launcher
 steam
 swaybg
 swaylock
-vesktop-bin
 wine
 wine-mono
 wireplumber

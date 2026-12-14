@@ -1,6 +1,4 @@
 cachyos-eac-signing-key
-cachyos-keyring
-cachyos-mirrorlist
 efibootmgr
 linux-cachyos-eac
 sbctl

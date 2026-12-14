@@ -2,7 +2,7 @@ bibata-cursor-theme-bin
 imhex-bin
 lug-helper
 proton-ge-custom-bin
-vesktop-bin
+spotifast-bin
 wayvr-bin
 xembedsniproxy
 yay-bin
