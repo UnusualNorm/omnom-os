@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 mkdir -p aurpkgs
-sudo podman run --rm -i --userns=keep-id:uid=1000,gid=1000 --user root \
+sudo podman run --rm -i \
     -v "$PWD/aurpkgs:/aurpkgs:Z" \
     -v "$PWD/pkglist.aur.txt:/tmp/pkglist.aur.txt:ro,Z" \
     -v "$PWD/pkgbuilds:/tmp/pkgbuilds:ro,Z" \
