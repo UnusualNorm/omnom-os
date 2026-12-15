@@ -16,7 +16,7 @@ ARG MODULES="base linux"
 COPY files /tmp/files
 RUN for module in $MODULES; do \
     cp -a /tmp/files/$module/. /mnt/ || exit 1; done && \
-    printf '\n[options]' >> /etc/pacman.conf && \
+    printf '\n[options]\n' >> /etc/pacman.conf && \
     find /mnt \( -type f -o -type l \) | \
     sed 's|^/mnt/|NoExtract = |' >> /etc/pacman.conf
 

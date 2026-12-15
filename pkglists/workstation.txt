@@ -51,7 +51,6 @@ qdirstat
 quickshell
 rtkit
 spotifast-bin
-spotify-launcher
 steam
 swaybg
 swaylock
