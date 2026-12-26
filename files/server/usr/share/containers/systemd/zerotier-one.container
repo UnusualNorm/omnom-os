@@ -1,0 +1,15 @@
+[Container]
+AddCapability=NET_ADMIN
+AddDevice=/dev/net/tun
+ContainerName=zerotier-one
+Image=docker.io/zerotier/zerotier:latest
+Pull=always
+Volume=/var/lib/zerotier-one:/var/lib/zerotier-one
+
+[Install]
+WantedBy=multi-user.target
+
+[Service]
+Restart=always
+StateDirectory=zerotier-one
+TimeoutStartSec=900

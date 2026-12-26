@@ -1,9 +1,11 @@
+alsa-utils
 audacity
 bibata-cursor-theme-bin
 bitwarden
 blender
 brave-origin-bin
 brightnessctl
+cups
 epic-games-launcher-bin
 fastfetch
 ffmpeg
@@ -11,6 +13,7 @@ flatpak
 foot
 fuzzel
 gimp
+glow
 gnome-keyring
 gparted
 greetd
@@ -20,7 +23,10 @@ imagemagick
 imhex-bin
 kanshi
 kdenlive
+libc++
+libc++abi
 libnotify
+libreoffice-fresh
 mako
 mission-center
 mpv
@@ -47,6 +53,8 @@ polkit-gnome
 power-profiles-daemon
 prismlauncher
 proton-ge-custom-bin
+python-lz4
+python-pyelftools
 qdirstat
 quickshell
 rtkit
@@ -54,6 +62,7 @@ spotifast-bin
 steam
 swaybg
 swaylock
+swig
 wine
 wine-mono
 wireplumber

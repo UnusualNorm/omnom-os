@@ -1,5 +1,6 @@
 set -e
 
+systemctl enable cups.service
 systemctl enable greetd.service
 systemctl enable power-profiles-daemon.service
 systemctl enable zerotier-one.service

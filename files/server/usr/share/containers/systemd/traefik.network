@@ -1,0 +1,6 @@
+[Network]
+Driver=bridge
+NetworkName=traefik
+
+[Install]
+WantedBy=multi-user.target

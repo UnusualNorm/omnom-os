@@ -31,6 +31,8 @@ jobs:
             modules: base linux-eac workstation norman
           - tag: normette
             modules: base linux workstation normette
+          - tag: omnix
+            modules: base linux server omnix
     permissions:
       contents: read
       id-token: write

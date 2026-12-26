@@ -1,3 +1,6 @@
+aspnet-runtime
+aspnet-targeting-pack
+bear
 clang
 cmake
 dotnet-sdk
