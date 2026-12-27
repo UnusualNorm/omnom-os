@@ -18,6 +18,7 @@ mono-msbuild
 mono-msbuild-sdkresolver
 nvidia-utils
 python-curl_cffi
+qemu-desktop
 rust
 rust-src
 rust-wasm

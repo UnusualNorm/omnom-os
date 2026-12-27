@@ -1,10 +1,26 @@
 #!/bin/sh
 set -eu
-for file in /usr/lib/homed-users/*.json; do
-    user=$(basename "$file" .json)
-    if homectl inspect "$user" >/dev/null 2>&1; then
-        homectl update --identity="$file" "$user"
+
+tmp=$(mktemp -d)
+trap 'rm -rf -- "$tmp"' EXIT
+
+for packaged in /usr/lib/homed-users/*.json; do
+    [ -f "$packaged" ] || continue
+    user=$(basename "$packaged" .json)
+    timestamp=$(date -r "$packaged" +%s%6N)
+    current="$tmp/$user/current.json"
+    merged="$tmp/$user/merged.json"
+
+    mkdir -- "$tmp/$user"
+    if homectl inspect -EE "$user" > "$current" 2>/dev/null; then
+        jq -es --argjson timestamp "$timestamp" \
+            '(.[0] * .[1]) | .lastChangeUSec = $timestamp' \
+            "$current" "$packaged" > "$merged"
+        homectl update --offline --identity="$merged" "$user"
     else
-        homectl create --identity="$file" "$user"
+        jq -e --argjson timestamp "$timestamp" \
+            '.lastChangeUSec = $timestamp' \
+            "$packaged" > "$merged"
+        homectl create --identity="$merged" "$user"
     fi
 done
