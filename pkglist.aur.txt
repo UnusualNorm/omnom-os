@@ -3,6 +3,7 @@ imhex-bin
 lug-helper
 proton-ge-custom-bin
 spotifast-bin
+t3code-bin
 wayvr-bin
 xembedsniproxy
 yay-bin
